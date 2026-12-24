@@ -20,7 +20,11 @@ I enjoy developing end-to-end projects, from data preparation and model training
 
 | Project | Focus |
 |---|---|
-| [Alpaca Object Detection](https://github.com/Zidanselawi/Alpaca-Object-Detection-YOLOv8) | Object Detection · YOLOv8 |
+| [Basketball Analytics](https://github.com/Zidanselawi/Basketball-Analytics-Computer-Vision) | Computer Vision · Sports Analytics |
+| [Football Analytics](https://github.com/Zidanselawi/Football-Analytics-Computer-Vision) | Computer Vision · Sports Analytics |
+| [Emotion Recognition API](https://github.com/Zidanselawi/Emotion-Recognition-API) | Deep Learning · Computer Vision · FastAPI |
+| [Automatic Number Plate Recognition](https://github.com/Zidanselawi/Automatic-Number-Plate-Recognition) | Computer Vision · Object Detection · OCR |
+| [Customer Satisfaction MLOps Pipeline](https://github.com/Zidanselawi/Customer-Satisfaction-MLOps-Pipeline) | Machine Learning · MLOps · ZenML · MLflow |
 | [AI Virtual Mouse](https://github.com/Zidanselawi/AI-Virtual-Mouse) | Computer Vision · Hand Tracking · Human-Computer Interaction |
 
 ## Currently Learning
